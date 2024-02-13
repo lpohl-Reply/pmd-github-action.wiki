@@ -19,8 +19,6 @@ def process_xml(xml_file):
 
     namespace = {'pmd': 'http://pmd.sourceforge.net/ruleset/2.0.0'}
     ruleset_name = root.get('name')
-    if not os.path.exists(ruleset_name) and root.findall('.//pmd:rule', namespace):
-        os.makedirs(ruleset_name)
     toc_dict[ruleset_name] = []
 
     for rule in root.findall('.//pmd:rule', namespace):
@@ -60,11 +58,11 @@ This rule is deprecated."""
 ```"""
 
         # Write markdown content to a file
-        output_file = os.path.join(f"{ruleset_name}/{rule_name}.md")
+        output_file = os.path.join(f"{rule_name}.md")
         with open(output_file, 'w') as f:
             f.write(markdown_content)
 
-        toc_dict[ruleset_name].append(f"[{rule_name}](<{ruleset_name}/{rule_name}.md>)")
+        toc_dict[ruleset_name].append(f"[{rule_name}](<{rule_name}.md>)")
 
 def main():
     input_folder = "rulesets"
