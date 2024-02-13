@@ -62,7 +62,7 @@ This rule is deprecated."""
         with open(output_file, 'w') as f:
             f.write(markdown_content)
 
-        toc_dict[ruleset_name].append(f"[{rule_name}](<wiki/{rule_name}.md>)")
+        toc_dict[ruleset_name].append(f"[{rule_name}]({rule_name})")
 
 def main():
     input_folder = "rulesets"
