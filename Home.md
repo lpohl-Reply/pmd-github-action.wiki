@@ -89,6 +89,9 @@ Rules that flag suboptimal code.
 | Rule Name | Message | Priority |
 |-|-|-|
 |[AvoidDebugStatements](AvoidDebugStatements)|Avoid debug statements since they impact on performance|3|
+|[AvoidDmlStatementsInLoops](AvoidDmlStatementsInLoops)|This rule is deprecated|-|
+|[AvoidSoqlInLoops](AvoidSoqlInLoops)|This rule is deprecated|-|
+|[AvoidSoslInLoops](AvoidSoslInLoops)|This rule is deprecated|-|
 |[EagerlyLoadedDescribeSObjectResult](EagerlyLoadedDescribeSObjectResult)|DescribeSObjectResult could be being loaded eagerly with all child relationships.|3|
 |[OperationWithLimitsInLoop](OperationWithLimitsInLoop)|Avoid operations in loops that may hit governor limits|3|
 
@@ -100,6 +103,7 @@ Rules that flag potential security flaws.
 |-|-|-|
 |[ApexBadCrypto](ApexBadCrypto)|Apex classes should use random IV/key|3|
 |[ApexCRUDViolation](ApexCRUDViolation)|Validate CRUD permission before SOQL/DML operation or enforce user mode|3|
+|[ApexCSRF](ApexCSRF)|This rule is deprecated|-|
 |[ApexDangerousMethods](ApexDangerousMethods)|Calling potentially dangerous method|3|
 |[ApexInsecureEndpoint](ApexInsecureEndpoint)|Apex callouts should use encrypted communication channels|3|
 |[ApexOpenRedirect](ApexOpenRedirect)|Apex classes should safely redirect to a known location|3|
