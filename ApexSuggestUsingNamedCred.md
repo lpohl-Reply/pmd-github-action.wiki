@@ -19,7 +19,7 @@ Instead, you should use *Named Credentials* and a callout endpoint.
 For more information, you can check [this](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_callouts_named_credentials.htm)
 
 **Priority:** 
-3
+1 (was 3)
 
 **Example:**
 ```apex

@@ -11,7 +11,7 @@ When possible make use of other debugging techniques such as the Apex Replay Deb
 For other valid use cases that the statement is in fact valid make use of the `@SuppressWarnings` annotation or the `//NOPMD` comment.
 
 **Priority:** 
-3
+1 (was 3)
 
 **Example:**
 ```apex

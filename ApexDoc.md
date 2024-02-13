@@ -21,7 +21,7 @@ This rule validates that:
 Method overrides and tests are both exempted from having ApexDoc.
 
 **Priority:** 
-3
+5 (was 3)
 
 **Example:**
 ```apex

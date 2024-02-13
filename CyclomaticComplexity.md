@@ -20,7 +20,7 @@ Reported methods should be broken down into several smaller methods. Reported cl
 into subcomponents.
 
 **Priority:** 
-3
+5 (was 3)
 
 **Example:**
 ```apex

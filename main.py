@@ -34,7 +34,7 @@ class Rule:
 {self.description}
 
 **Priority:** 
-{self.priority if not self.is_overridden else f"{self.override_priority} (was {self.priority})"}
+{self.priority if not self.is_overridden or self.override_priority == self.priority else f"{self.override_priority} (was {self.priority})"}
 
 **Example:**
 ```apex
@@ -51,7 +51,7 @@ This rule is deprecated."""
     def get_toc_entry(self) -> str:
         if (self.deprecated):
             return  f"|[{self.name}]({self.name})|This rule is deprecated|-|\n"
-        return f"|[{self.name}]({self.name})|{self.message}|{self.priority if not self.is_overridden else f"{self.override_priority} (was {self.priority})"}|\n"
+        return f"|[{self.name}]({self.name})|{self.message}|{self.priority if not self.is_overridden or self.override_priority == self.priority else f"{self.override_priority} (was {self.priority})"}|\n"
 
 def generate_toc():
     toc = "# Table of Contents\n\n"
@@ -86,7 +86,7 @@ def process_xml_overrides(xml_file):
     for rule in root.findall('.//pmd:rule', namespace):
         name = rule.get('ref').split('/')[-1]
         priority = rule.find('pmd:priority', namespace)
-        if not priority:
+        if priority is None:
             continue
 
         priority = priority.text.strip()
@@ -96,6 +96,7 @@ def process_xml_overrides(xml_file):
                 if name == value.name:
                     value.is_overridden = True
                     value.override_priority = priority
+                    value.store_md()
 
 if __name__ == "__main__":
     input_folder = "rulesets"

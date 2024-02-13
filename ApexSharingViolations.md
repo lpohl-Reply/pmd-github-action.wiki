@@ -8,7 +8,7 @@ Detect classes declared without explicit sharing mode if DML methods are used. T
 forces the developer to take access restrictions into account before modifying objects.
 
 **Priority:** 
-3
+1 (was 3)
 
 **Example:**
 ```apex

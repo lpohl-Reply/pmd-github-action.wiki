@@ -9,7 +9,7 @@ indentation is lost then it becomes difficult to separate the code being control
 from the rest.
 
 **Priority:** 
-3
+1 (was 3)
 
 **Example:**
 ```apex

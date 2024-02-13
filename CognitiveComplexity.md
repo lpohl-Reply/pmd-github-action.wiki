@@ -19,7 +19,7 @@ By default, this rule reports methods with a complexity of 15 or more. Reported 
 complex components.
 
 **Priority:** 
-3
+5 (was 3)
 
 **Example:**
 ```apex

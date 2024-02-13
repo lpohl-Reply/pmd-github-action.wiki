@@ -8,7 +8,7 @@ Checks against accessing endpoints under plain **http**. You should always use
 **https** for security.
 
 **Priority:** 
-3
+2 (was 3)
 
 **Example:**
 ```apex

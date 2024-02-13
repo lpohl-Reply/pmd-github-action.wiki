@@ -7,7 +7,7 @@ Avoid untrusted/unescaped variables in DML query
 Detects the usage of untrusted / unescaped variables in DML queries.
 
 **Priority:** 
-3
+1 (was 3)
 
 **Example:**
 ```apex

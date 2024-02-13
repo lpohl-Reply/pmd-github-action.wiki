@@ -8,7 +8,7 @@ Apex allows the use of several variables declaration of the same type on one lin
 can lead to quite messy code. This rule looks for several declarations on the same line.
 
 **Priority:** 
-1
+3 (was 1)
 
 **Example:**
 ```apex

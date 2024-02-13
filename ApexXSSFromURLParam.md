@@ -8,7 +8,7 @@ Makes sure that all values obtained from URL parameters are properly escaped / s
 to avoid XSS attacks.
 
 **Priority:** 
-3
+2 (was 3)
 
 **Example:**
 ```apex

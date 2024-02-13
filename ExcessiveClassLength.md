@@ -9,7 +9,7 @@ responsibilities that could be provided by external classes or functions. In bre
 apart the code becomes more managable and ripe for reuse.
 
 **Priority:** 
-3
+4 (was 3)
 
 **Example:**
 ```apex

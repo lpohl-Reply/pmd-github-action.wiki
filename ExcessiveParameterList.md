@@ -8,7 +8,7 @@ Methods with numerous parameters are a challenge to maintain, especially if most
 same datatype. These situations usually denote the need for new objects to wrap the numerous parameters.
 
 **Priority:** 
-3
+5 (was 3)
 
 **Example:**
 ```apex

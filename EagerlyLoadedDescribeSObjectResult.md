@@ -30,7 +30,7 @@ Properties:
     You might ignore this, if you can make sure, that you don't run a mix of API Versions.
 
 **Priority:** 
-3
+4 (was 3)
 
 **Example:**
 ```apex

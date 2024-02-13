@@ -8,7 +8,7 @@ The rule makes sure you are using randomly generated IVs and keys for `Crypto` c
 Hard-wiring these values greatly compromises the security of encrypted data.
 
 **Priority:** 
-3
+1 (was 3)
 
 **Example:**
 ```apex
