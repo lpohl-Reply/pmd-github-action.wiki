@@ -8,9 +8,13 @@ def generate_toc():
     for key, values in toc_dict.items():
         if not values:
             continue
-        toc += f"* {key}\n"
+        toc += f"# {key[0]}\n\n"
+        toc += f"{key[1]}\n\n"
+        toc += f"| Rule Name | Message | Priority |\n"
+        toc += f"|-|-|-|\n"
         for value in values:
-            toc += f"  * {value}\n"
+            toc += f"{value}\n"
+        toc +='\n'
     return toc
 
 def process_xml(xml_file):
@@ -19,7 +23,8 @@ def process_xml(xml_file):
 
     namespace = {'pmd': 'http://pmd.sourceforge.net/ruleset/2.0.0'}
     ruleset_name = root.get('name')
-    toc_dict[ruleset_name] = []
+    ruleset_description = root.find('.//pmd:description', namespace).text.strip()
+    toc_dict[(ruleset_name, ruleset_description)] = []
 
     for rule in root.findall('.//pmd:rule', namespace):
 
@@ -62,12 +67,11 @@ This rule is deprecated."""
         with open(output_file, 'w') as f:
             f.write(markdown_content)
 
-        toc_dict[ruleset_name].append(f"[{rule_name}]({rule_name})")
+        toc_dict[(ruleset_name, ruleset_description)].append(f"|[{rule_name}]({rule_name})|{rule_message}|{rule_priority}|")
 
-def main():
+if __name__ == "__main__":
     input_folder = "rulesets"
 
-    # Iterate through XML files in the input folder
     for filename in os.listdir(input_folder):
         if filename.endswith(".xml"):
             xml_file = os.path.join(input_folder, filename)
@@ -75,6 +79,3 @@ def main():
             
     with open('Home.md', 'w') as f:
         f.write(generate_toc())
-
-if __name__ == "__main__":
-    main()
