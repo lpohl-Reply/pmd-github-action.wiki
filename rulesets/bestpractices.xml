@@ -274,6 +274,7 @@ public class Foo {
         <description>
 Detects when a local variable is declared and/or assigned but not used.
         </description>
+        <priority>3</priority>
         <example>
 <![CDATA[
     public Boolean bar(String z) {
