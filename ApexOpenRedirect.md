@@ -1,19 +1,19 @@
 # Rule: ApexOpenRedirect
 
-### Message:
+### Message
 
 Apex classes should safely redirect to a known location
 
-### Description:
+### Description
 
 Checks against redirects to user-controlled locations. This prevents attackers from
 redirecting users to phishing sites.
 
-### Priority:
+### Priority
 
 3 (was 3)
 
-### Example:
+### Example
 
 ```apex
 public without sharing class Foo {

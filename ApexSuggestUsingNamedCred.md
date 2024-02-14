@@ -1,10 +1,10 @@
 # Rule: ApexSuggestUsingNamedCred
 
-### Message:
+### Message
 
 Suggest named credentials for authentication
 
-### Description:
+### Description
 
 Detects hardcoded credentials used in requests to an endpoint.
 
@@ -20,11 +20,11 @@ Instead, you should use *Named Credentials* and a callout endpoint.
 
 For more information, you can check [this](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_callouts_named_credentials.htm)
 
-### Priority:
+### Priority
 
 1 (was 3)
 
-### Example:
+### Example
 
 ```apex
 public class Foo {

@@ -53,14 +53,16 @@ class Rule:
         return f"|[{self.name}]({self.name})|{self.message}|{self.get_priority_str()}|\n"
 
 def generate_toc():
-    toc = "# Table of Contents\n\n"
+    toc = "# PMD Rules as applied at Arlanis reply\n\n"
     for key, values in toc_dict.items():
         if not values:
             continue
-        category_toc = (f"# {key[0]}"
-                        f"{key[1]}"
-                        f"| Rule Name | Message | Priority |"
-                        f"|-|-|-|")
+        
+        with open('templates/category.md', 'r') as f:
+            cat_name = key[0]
+            cat_desc = key[1]
+            category_toc = f.read().format(cat_name, cat_desc)
+
         for value in values:
             category_toc += value.get_toc_entry()
         

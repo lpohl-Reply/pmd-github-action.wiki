@@ -1,18 +1,18 @@
 # Rule: ApexSOQLInjection
 
-### Message:
+### Message
 
 Avoid untrusted/unescaped variables in DML query
 
-### Description:
+### Description
 
 Detects the usage of untrusted / unescaped variables in DML queries.
 
-### Priority:
+### Priority
 
 1 (was 3)
 
-### Example:
+### Example
 
 ```apex
 public class Foo {

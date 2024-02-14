@@ -1,10 +1,10 @@
 # Rule: UnusedMethod
 
-### Message:
+### Message
 
 Unused methods make understanding code harder
 
-### Description:
+### Description
 
 Avoid having unused methods since they make understanding and maintaining code harder.
 
@@ -44,11 +44,11 @@ well-formed `sfdx-project.json`:
 }
 ```
 
-### Priority:
+### Priority
 
 3 (was 3)
 
-### Example:
+### Example
 
 ```apex
 public class Triangle {

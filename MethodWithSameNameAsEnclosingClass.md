@@ -1,18 +1,18 @@
 # Rule: MethodWithSameNameAsEnclosingClass
 
-### Message:
+### Message
 
 Classes should not have non-constructor methods with the same name as the class
 
-### Description:
+### Description
 
 Non-constructor methods should not have the same name as the enclosing class.
 
-### Priority:
+### Priority
 
 3 (was 3)
 
-### Example:
+### Example
 
 ```apex
 public class MyClass {

@@ -1,10 +1,10 @@
 # Rule: ClassNamingConventions
 
-### Message:
+### Message
 
 The {0} name ''{1}'' doesn''t match ''{2}''
 
-### Description:
+### Description
 
 Configurable naming conventions for type declarations. This rule reports
             type declarations which do not match the regex that applies to their
@@ -13,11 +13,11 @@ Configurable naming conventions for type declarations. This rule reports
 
             By default this rule uses the standard Apex naming convention (Pascal case).
 
-### Priority:
+### Priority
 
 1 (was 1)
 
-### Example:
+### Example
 
 ```apex
 public class FooClass { } // This is in pascal case, so it's ok

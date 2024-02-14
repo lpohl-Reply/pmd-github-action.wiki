@@ -1,18 +1,18 @@
 # Rule: ApexUnitTestShouldNotUseSeeAllDataTrue
 
-### Message:
+### Message
 
 Apex unit tests should not use @isTest(seeAllData = true)
 
-### Description:
+### Description
 
 Apex unit tests should not use @isTest(seeAllData=true) because it opens up the existing database data for unexpected modification by tests.
 
-### Priority:
+### Priority
 
 3 (was 3)
 
-### Example:
+### Example
 
 ```apex
 @isTest(seeAllData = true)

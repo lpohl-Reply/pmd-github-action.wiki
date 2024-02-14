@@ -1,18 +1,18 @@
 # Rule: AvoidDeeplyNestedIfStmts
 
-### Message:
+### Message
 
 Deeply nested if..then statements are hard to read
 
-### Description:
+### Description
 
 Avoid creating deeply nested if-then statements since they are harder to read and error-prone to maintain.
 
-### Priority:
+### Priority
 
 3 (was 3)
 
-### Example:
+### Example
 
 ```apex
 public class Foo {

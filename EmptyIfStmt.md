@@ -1,18 +1,18 @@
 # Rule: EmptyIfStmt
 
-### Message:
+### Message
 
 Avoid empty 'if' statements
 
-### Description:
+### Description
 
 Empty If Statement finds instances where a condition is checked but nothing is done about it.
 
-### Priority:
+### Priority
 
 3 (was 3)
 
-### Example:
+### Example
 
 ```apex
 public class Foo {

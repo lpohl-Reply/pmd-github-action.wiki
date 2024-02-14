@@ -1,20 +1,20 @@
 # Rule: ApexXSSFromEscapeFalse
 
-### Message:
+### Message
 
 Apex classes should escape Strings in error messages
 
-### Description:
+### Description
 
 Reports on calls to `addError` with disabled escaping. The message passed to `addError`
 will be displayed directly to the user in the UI, making it prime ground for XSS
 attacks if unescaped.
 
-### Priority:
+### Priority
 
 3 (was 3)
 
-### Example:
+### Example
 
 ```apex
 public without sharing class Foo {

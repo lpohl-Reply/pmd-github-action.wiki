@@ -1,10 +1,10 @@
 # Rule: TestMethodsMustBeInTestClasses
 
-### Message:
+### Message
 
 Test methods must be in test classes
 
-### Description:
+### Description
 
 Test methods marked as a testMethod or annotated with @IsTest,
           but not residing in a test class should be moved to a proper
@@ -14,11 +14,11 @@ Test methods marked as a testMethod or annotated with @IsTest,
           making classes that violate this rule fail compile-time. This rule is mostly usable when
           dealing with legacy code.
 
-### Priority:
+### Priority
 
 3 (was 3)
 
-### Example:
+### Example
 
 ```apex
 // Violating

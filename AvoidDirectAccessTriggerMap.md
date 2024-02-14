@@ -1,18 +1,18 @@
 # Rule: AvoidDirectAccessTriggerMap
 
-### Message:
+### Message
 
 Avoid directly accessing Trigger.old and Trigger.new
 
-### Description:
+### Description
 
 Avoid directly accessing Trigger.old and Trigger.new as it can lead to a bug. Triggers should be bulkified and iterate through the map to handle the actions for each item separately.
 
-### Priority:
+### Priority
 
 3 (was 3)
 
-### Example:
+### Example
 
 ```apex
 trigger AccountTrigger on Account (before insert, before update) {

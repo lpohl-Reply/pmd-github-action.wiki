@@ -1,18 +1,18 @@
 # Rule: EmptyTryOrFinallyBlock
 
-### Message:
+### Message
 
 Avoid empty try or finally blocks
 
-### Description:
+### Description
 
 Avoid empty try or finally blocks - what's the point?
 
-### Priority:
+### Priority
 
 3 (was 3)
 
-### Example:
+### Example
 
 ```apex
 public class Foo {

@@ -1,10 +1,10 @@
 # Rule: CyclomaticComplexity
 
-### Message:
+### Message
 
 The {0} ''{1}'' has a{2} cyclomatic complexity of {3}.
 
-### Description:
+### Description
 
 The complexity of methods directly affects maintenance costs and readability. Concentrating too much decisional logic
 in a single method makes its behaviour hard to read and change.
@@ -21,11 +21,11 @@ methods' complexities reaches 40, even if none of the methods was directly repor
 Reported methods should be broken down into several smaller methods. Reported classes should probably be broken down
 into subcomponents.
 
-### Priority:
+### Priority
 
 5 (was 3)
 
-### Example:
+### Example
 
 ```apex
 public class Complicated {

@@ -1,18 +1,18 @@
 # Rule: FieldDeclarationsShouldBeAtStart
 
-### Message:
+### Message
 
 Field declaration for ''{0}'' should be before method declarations in its class
 
-### Description:
+### Description
 
 Field declarations should appear before method declarations within a class.
 
-### Priority:
+### Priority
 
 3 (was 3)
 
-### Example:
+### Example
 
 ```apex
 class Foo {

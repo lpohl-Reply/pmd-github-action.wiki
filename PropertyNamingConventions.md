@@ -1,10 +1,10 @@
 # Rule: PropertyNamingConventions
 
-### Message:
+### Message
 
 The {0} name ''{1}'' doesn''t match ''{2}''
 
-### Description:
+### Description
 
 Configurable naming conventions for property declarations. This rule reports
             property declarations which do not match the regex that applies to their
@@ -13,11 +13,11 @@ Configurable naming conventions for property declarations. This rule reports
 
             By default this rule uses the standard Apex naming convention (Camel case).
 
-### Priority:
+### Priority
 
 1 (was 1)
 
-### Example:
+### Example
 
 ```apex
 public class Foo {

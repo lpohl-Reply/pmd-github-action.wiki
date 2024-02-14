@@ -1,20 +1,20 @@
 # Rule: ExcessiveClassLength
 
-### Message:
+### Message
 
 Avoid really long classes.
 
-### Description:
+### Description
 
 Excessive class file lengths are usually indications that the class may be burdened with excessive
 responsibilities that could be provided by external classes or functions. In breaking these methods
 apart the code becomes more managable and ripe for reuse.
 
-### Priority:
+### Priority
 
 4 (was 3)
 
-### Example:
+### Example
 
 ```apex
 public class Foo {

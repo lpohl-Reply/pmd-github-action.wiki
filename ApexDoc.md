@@ -1,10 +1,10 @@
 # Rule: ApexDoc
 
-### Message:
+### Message
 
 ApexDoc comment is missing or incorrect
 
-### Description:
+### Description
 
 This rule validates that:
 
@@ -22,11 +22,11 @@ This rule validates that:
 
 Method overrides and tests are both exempted from having ApexDoc.
 
-### Priority:
+### Priority
 
 5 (was 3)
 
-### Example:
+### Example
 
 ```apex
 /**

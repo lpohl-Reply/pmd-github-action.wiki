@@ -1,10 +1,10 @@
 # Rule: AvoidDebugStatements
 
-### Message:
+### Message
 
 Avoid debug statements since they impact on performance
 
-### Description:
+### Description
 
 Debug statements contribute to longer transactions and consume Apex CPU time even when debug logs are not being captured.
 
@@ -12,11 +12,11 @@ When possible make use of other debugging techniques such as the Apex Replay Deb
 
 For other valid use cases that the statement is in fact valid make use of the `@SuppressWarnings` annotation or the `//NOPMD` comment.
 
-### Priority:
+### Priority
 
 1 (was 3)
 
-### Example:
+### Example
 
 ```apex
 public class Foo {

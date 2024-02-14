@@ -1,10 +1,10 @@
 # Rule: FieldNamingConventions
 
-### Message:
+### Message
 
 The {0} name ''{1}'' doesn''t match ''{2}''
 
-### Description:
+### Description
 
 Configurable naming conventions for field declarations. This rule reports variable declarations
             which do not match the regex that applies to their specific kind ---e.g. constants (static final),
@@ -12,11 +12,11 @@ Configurable naming conventions for field declarations. This rule reports variab
 
             By default this rule uses the standard Apex naming convention (Camel case).
 
-### Priority:
+### Priority
 
 1 (was 1)
 
-### Example:
+### Example
 
 ```apex
 public class Foo {
