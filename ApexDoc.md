@@ -1,9 +1,11 @@
 # Rule: ApexDoc
 
-**Message:** 
+### Message:
+
 ApexDoc comment is missing or incorrect
 
-**Description:** 
+### Description:
+
 This rule validates that:
 
 *   ApexDoc comments are present for classes, methods, and properties that are public or global, excluding
@@ -20,10 +22,12 @@ This rule validates that:
 
 Method overrides and tests are both exempted from having ApexDoc.
 
-**Priority:** 
+### Priority:
+
 5 (was 3)
 
-**Example:**
+### Example:
+
 ```apex
 /**
  * @description Hello World

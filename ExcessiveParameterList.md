@@ -1,16 +1,20 @@
 # Rule: ExcessiveParameterList
 
-**Message:** 
+### Message:
+
 Avoid long parameter lists.
 
-**Description:** 
+### Description:
+
 Methods with numerous parameters are a challenge to maintain, especially if most of them share the
 same datatype. These situations usually denote the need for new objects to wrap the numerous parameters.
 
-**Priority:** 
+### Priority:
+
 5 (was 3)
 
-**Example:**
+### Example:
+
 ```apex
 // too many arguments liable to be mixed up
 public void addPerson(Integer birthYear, Integer birthMonth, Integer birthDate, Integer height, Integer weight, Integer ssn) {

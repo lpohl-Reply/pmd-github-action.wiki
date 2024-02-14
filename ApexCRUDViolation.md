@@ -1,9 +1,11 @@
 # Rule: ApexCRUDViolation
 
-**Message:** 
+### Message:
+
 Validate CRUD permission before SOQL/DML operation or enforce user mode
 
-**Description:** 
+### Description:
+
 The rule validates you are checking for access permissions before a SOQL/SOSL/DML operation.
 Since Apex runs by default in system mode not having proper permissions checks results in escalation of
 privilege and may produce runtime errors. This check forces you to handle such scenarios.
@@ -61,10 +63,12 @@ check happens automatically and is not needed explicitly. However, the rule can'
 whether a getter is a VF getter or not and reports a violation in any case. In such cases, the violation
 should be [suppressed](pmd_userdocs_suppressing_warnings.html).
 
-**Priority:** 
-3
+### Priority:
 
-**Example:**
+3 (was 3)
+
+### Example:
+
 ```apex
 public class Foo {
     public Contact foo(String status, String ID) {

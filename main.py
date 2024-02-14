@@ -8,15 +8,14 @@ overrides = []
 class Rule:
     def __init__(self, rule) -> None:
         self.name = rule.get('name')
-
-        self.deprecated = rule.get('deprecated') == 'true' if rule.get('deprecated') else False
+        self.deprecated = False
+        if rule.get('deprecated'):
+            self.deprecated = bool(rule.get('deprecated'))
 
         if not self.deprecated:
             self.message = rule.get('message')
-            
             self.description = rule.find('pmd:description', namespace).text.strip()
             self.priority = rule.find('pmd:priority', namespace).text.strip()
-                
             self.example = rule.find('pmd:example', namespace).text.strip()
 
             self.is_overridden = False
@@ -24,47 +23,49 @@ class Rule:
 
         self.store_md()
 
+    def get_priority_str(self):
+        priority = self.priority
+        if self.is_overridden or self.override_priority == self.priority:
+            priority = f"{self.override_priority} (was {self.priority})"
+
+        return priority
+
+
     def store_md(self) -> None:
-        markdown_content = f"""# Rule: {self.name}
+        if self.deprecated:
+            md_content = (f"# Rule: {self.name}"
+                          ""
+                          "This rule is deprecated.")
+            with open('templates/depricate.md', 'r') as f:
+                md_content = f.read().format(self.name)
+        else:
+            with open('templates/rule.md', 'r') as f:
+                md_content = f.read().format(self.name, self.message, self.description, self.get_priority_str(), self.example)
 
-**Message:** 
-{self.message}
-
-**Description:** 
-{self.description}
-
-**Priority:** 
-{self.priority if not self.is_overridden or self.override_priority == self.priority else f"{self.override_priority} (was {self.priority})"}
-
-**Example:**
-```apex
-{self.example}
-```""" if not self.deprecated else f"""# Rule: {self.name}
-
-This rule is deprecated."""
-
-        # Write markdown content to a file
         output_file = os.path.join(f"{self.name}.md")
         with open(output_file, 'w') as f:
-            f.write(markdown_content)
+            f.write(md_content)
         
     def get_toc_entry(self) -> str:
         if (self.deprecated):
             return  f"|[{self.name}]({self.name})|This rule is deprecated|-|\n"
-        return f"|[{self.name}]({self.name})|{self.message}|{self.priority if not self.is_overridden or self.override_priority == self.priority else f"{self.override_priority} (was {self.priority})"}|\n"
+        
+        return f"|[{self.name}]({self.name})|{self.message}|{self.get_priority_str()}|\n"
 
 def generate_toc():
     toc = "# Table of Contents\n\n"
     for key, values in toc_dict.items():
         if not values:
             continue
-        toc += f"# {key[0]}\n\n"
-        toc += f"{key[1]}\n\n"
-        toc += f"| Rule Name | Message | Priority |\n"
-        toc += f"|-|-|-|\n"
+        category_toc = (f"# {key[0]}"
+                        f"{key[1]}"
+                        f"| Rule Name | Message | Priority |"
+                        f"|-|-|-|")
         for value in values:
-            toc += value.get_toc_entry()
-        toc +='\n'
+            category_toc += value.get_toc_entry()
+        
+        category_toc += '\n'
+        toc += category_toc
     return toc
 
 def process_xml(xml_file):

@@ -1,16 +1,20 @@
 # Rule: ApexInsecureEndpoint
 
-**Message:** 
+### Message:
+
 Apex callouts should use encrypted communication channels
 
-**Description:** 
+### Description:
+
 Checks against accessing endpoints under plain **http**. You should always use
 **https** for security.
 
-**Priority:** 
+### Priority:
+
 2 (was 3)
 
-**Example:**
+### Example:
+
 ```apex
 public without sharing class Foo {
     void foo() {

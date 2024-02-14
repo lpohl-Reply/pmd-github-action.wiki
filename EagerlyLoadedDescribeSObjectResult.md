@@ -1,9 +1,11 @@
 # Rule: EagerlyLoadedDescribeSObjectResult
 
-**Message:** 
+### Message:
+
 DescribeSObjectResult could be being loaded eagerly with all child relationships.
 
-**Description:** 
+### Description:
+
 This rule finds `DescribeSObjectResult`s which could have been loaded eagerly via `SObjectType.getDescribe()`.
 
 When using `SObjectType.getDescribe()` or `Schema.describeSObjects()` without supplying a `SObjectDescribeOptions`,
@@ -29,10 +31,12 @@ Properties:
     With this property enabled, such usages are found.
     You might ignore this, if you can make sure, that you don't run a mix of API Versions.
 
-**Priority:** 
+### Priority:
+
 4 (was 3)
 
-**Example:**
+### Example:
+
 ```apex
 public class Foo {
     public static void bar(List<Account> accounts) {

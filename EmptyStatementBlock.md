@@ -1,15 +1,19 @@
 # Rule: EmptyStatementBlock
 
-**Message:** 
+### Message:
+
 Avoid empty block statements.
 
-**Description:** 
+### Description:
+
 Empty block statements serve no purpose and should be removed.
 
-**Priority:** 
-3
+### Priority:
 
-**Example:**
+3 (was 3)
+
+### Example:
+
 ```apex
 public class Foo {
 

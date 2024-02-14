@@ -1,17 +1,21 @@
 # Rule: ApexUnitTestClassShouldHaveAsserts
 
-**Message:** 
+### Message:
+
 Apex unit tests should System.assert() or assertEquals() or assertNotEquals()
 
-**Description:** 
+### Description:
+
 Apex unit tests should include at least one assertion.  This makes the tests more robust, and using assert
 with messages provide the developer a clearer idea of what the test does.  Custom assert method invocation
 patterns can be specified using the 'additionalAssertMethodPattern' property if required.
 
-**Priority:** 
-3
+### Priority:
 
-**Example:**
+3 (was 3)
+
+### Example:
+
 ```apex
 @isTest
 public class Foo {

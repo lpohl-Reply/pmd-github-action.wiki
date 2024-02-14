@@ -1,17 +1,21 @@
 # Rule: DebugsShouldUseLoggingLevel
 
-**Message:** 
+### Message:
+
 Calls to System.debug should specify a logging level.
 
-**Description:** 
+### Description:
+
 The first parameter of System.debug, when using the signature with two parameters, is a LoggingLevel enum.
 
 Having the Logging Level specified provides a cleaner log, and improves readability of it.
 
-**Priority:** 
-3
+### Priority:
 
-**Example:**
+3 (was 3)
+
+### Example:
+
 ```apex
 @isTest
 public class Foo {

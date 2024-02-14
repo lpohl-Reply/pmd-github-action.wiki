@@ -1,9 +1,11 @@
 # Rule: ApexDangerousMethods
 
-**Message:** 
+### Message:
+
 Calling potentially dangerous method
 
-**Description:** 
+### Description:
+
 Checks against calling dangerous methods.
 
 For the time being, it reports:
@@ -13,10 +15,12 @@ opens the door to several attacks and requires manual validation, which is unrel
 * Calling `System.debug` passing sensitive data as parameter, which could lead to exposure
 of private data.
 
-**Priority:** 
+### Priority:
+
 2 (was 3)
 
-**Example:**
+### Example:
+
 ```apex
 public class Foo {
     public Foo() {

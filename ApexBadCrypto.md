@@ -1,16 +1,20 @@
 # Rule: ApexBadCrypto
 
-**Message:** 
+### Message:
+
 Apex classes should use random IV/key
 
-**Description:** 
+### Description:
+
 The rule makes sure you are using randomly generated IVs and keys for `Crypto` calls.
 Hard-wiring these values greatly compromises the security of encrypted data.
 
-**Priority:** 
+### Priority:
+
 1 (was 3)
 
-**Example:**
+### Example:
+
 ```apex
 public without sharing class Foo {
     Blob hardCodedIV = Blob.valueOf('Hardcoded IV 123');

@@ -1,15 +1,19 @@
 # Rule: UnusedLocalVariable
 
-**Message:** 
+### Message:
+
 Variable ''{0}'' defined but not used
 
-**Description:** 
+### Description:
+
 Detects when a local variable is declared and/or assigned but not used.
 
-**Priority:** 
-3
+### Priority:
 
-**Example:**
+3 (was 3)
+
+### Example:
+
 ```apex
 public Boolean bar(String z) {
         String x = 'some string'; // not used

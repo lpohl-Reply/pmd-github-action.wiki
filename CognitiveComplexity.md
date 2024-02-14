@@ -1,9 +1,11 @@
 # Rule: CognitiveComplexity
 
-**Message:** 
+### Message:
+
 The {0} ''{1}'' has a{2} cognitive complexity of {3}, current threshold is {4}
 
-**Description:** 
+### Description:
+
 Methods that are highly complex are difficult to read and more costly to maintain. If you include too much decisional
 logic within a single method, you make its behavior hard to understand and more difficult to modify.
 
@@ -18,10 +20,12 @@ Information about Cognitive complexity can be found in the original paper here:
 By default, this rule reports methods with a complexity of 15 or more. Reported methods should be broken down into less
 complex components.
 
-**Priority:** 
+### Priority:
+
 5 (was 3)
 
-**Example:**
+### Example:
+
 ```apex
 public class Foo {
     // Has a cognitive complexity of 0

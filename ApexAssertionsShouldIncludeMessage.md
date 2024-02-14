@@ -1,17 +1,21 @@
 # Rule: ApexAssertionsShouldIncludeMessage
 
-**Message:** 
+### Message:
+
 Apex test assert statement should make use of the message parameter.
 
-**Description:** 
+### Description:
+
 The second parameter of System.assert/third parameter of System.assertEquals/System.assertNotEquals is a message.
 Having a second/third parameter provides more information and makes it easier to debug the test failure and
 improves the readability of test output.
 
-**Priority:** 
+### Priority:
+
 5 (was 3)
 
-**Example:**
+### Example:
+
 ```apex
 @isTest
 public class Foo {

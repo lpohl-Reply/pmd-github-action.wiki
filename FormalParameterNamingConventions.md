@@ -1,9 +1,11 @@
 # Rule: FormalParameterNamingConventions
 
-**Message:** 
+### Message:
+
 The {0} name ''{1}'' doesn''t match ''{2}''
 
-**Description:** 
+### Description:
+
 Configurable naming conventions for formal parameters of methods.
             This rule reports formal parameters which do not match the regex that applies to their
             specific kind (e.g. method parameter, or final method parameter). Each regex can be
@@ -11,10 +13,12 @@ Configurable naming conventions for formal parameters of methods.
 
             By default this rule uses the standard Apex naming convention (Camel case).
 
-**Priority:** 
-1
+### Priority:
 
-**Example:**
+1 (was 1)
+
+### Example:
+
 ```apex
 public class Foo {
     public bar(Integer methodParameter) { } // This is in camel case, so it's ok

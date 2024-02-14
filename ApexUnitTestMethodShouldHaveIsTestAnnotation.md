@@ -1,18 +1,22 @@
 # Rule: ApexUnitTestMethodShouldHaveIsTestAnnotation
 
-**Message:** 
+### Message:
+
 Apex test methods should have @isTest annotation.
 
-**Description:** 
+### Description:
+
 Apex test methods should have `@isTest` annotation instead of the `testMethod` keyword,
 as `testMethod` is deprecated.
 Salesforce advices to use [@isTest](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_annotation_isTest.htm)
 annotation for test classes and methods.
 
-**Priority:** 
-3
+### Priority:
 
-**Example:**
+3 (was 3)
+
+### Example:
+
 ```apex
 @isTest
 private class ATest {

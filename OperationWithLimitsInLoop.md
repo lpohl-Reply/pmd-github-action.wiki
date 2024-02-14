@@ -1,15 +1,19 @@
 # Rule: OperationWithLimitsInLoop
 
-**Message:** 
+### Message:
+
 Avoid operations in loops that may hit governor limits
 
-**Description:** 
+### Description:
+
 Database class methods, DML operations, SOQL queries, SOSL queries, Approval class methods, Email sending, async scheduling or queueing within loops can cause governor limit exceptions. Instead, try to batch up the data into a list and invoke the operation once on that list of data outside the loop.
 
-**Priority:** 
+### Priority:
+
 2 (was 3)
 
-**Example:**
+### Example:
+
 ```apex
 public class Something {
     public void databaseMethodInsideOfLoop(List<Account> accounts) {

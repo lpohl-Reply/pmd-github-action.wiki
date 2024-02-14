@@ -1,16 +1,20 @@
 # Rule: ApexUnitTestClassShouldHaveRunAs
 
-**Message:** 
+### Message:
+
 Apex unit test classes should have at least one System.runAs() call
 
-**Description:** 
+### Description:
+
 Apex unit tests should include at least one runAs method.  This makes the tests more robust, and independent from the 
 user running it.
 
-**Priority:** 
-3
+### Priority:
 
-**Example:**
+3 (was 3)
+
+### Example:
+
 ```apex
 @isTest
 private class TestRunAs {

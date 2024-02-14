@@ -1,17 +1,21 @@
 # Rule: AvoidHardcodingId
 
-**Message:** 
+### Message:
+
 Hardcoding Id's is bound to break when changing environments.
 
-**Description:** 
+### Description:
+
 When deploying Apex code between sandbox and production environments, or installing Force.com AppExchange packages,
 it is essential to avoid hardcoding IDs in the Apex code. By doing so, if the record IDs change between environments,
 the logic can dynamically identify the proper data to operate against and not fail.
 
-**Priority:** 
+### Priority:
+
 1 (was 3)
 
-**Example:**
+### Example:
+
 ```apex
 public without sharing class Foo {
     void foo() {
