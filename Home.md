@@ -1,26 +1,6 @@
 # PMD Rules as applied at Arlanis reply
 
 
-## Design
-
-Rules that help you discover design issues.
-
-| Rule Name | Message | Priority |
-|-|-|-|
-|[AvoidDeeplyNestedIfStmts](AvoidDeeplyNestedIfStmts)|Deeply nested if..then statements are hard to read|3|
-|[UnusedMethod](UnusedMethod)|Unused methods make understanding code harder|3|
-|[CyclomaticComplexity](CyclomaticComplexity)|The {0} ''{1}'' has a{2} cyclomatic complexity of {3}.|5 (was 3)|
-|[CognitiveComplexity](CognitiveComplexity)|The {0} ''{1}'' has a{2} cognitive complexity of {3}, current threshold is {4}|5 (was 3)|
-|[ExcessiveClassLength](ExcessiveClassLength)|Avoid really long classes.|4 (was 3)|
-|[ExcessiveParameterList](ExcessiveParameterList)|Avoid long parameter lists.|5 (was 3)|
-|[ExcessivePublicCount](ExcessivePublicCount)|The class {0} has {1} public methods, attributes, and properties (limit: {2})|5 (was 3)|
-|[NcssConstructorCount](NcssConstructorCount)|The constructor has an NCSS line count of {0}|3|
-|[NcssMethodCount](NcssMethodCount)|The method ''{0}()'' has an NCSS line count of {1} (limit: {2})|3|
-|[NcssTypeCount](NcssTypeCount)|The type has an NCSS line count of {0}|3|
-|[StdCyclomaticComplexity](StdCyclomaticComplexity)|The {0} ''{1}'' has a Standard Cyclomatic Complexity of {2}.|5 (was 3)|
-|[TooManyFields](TooManyFields)|Too many fields|3|
-
-
 ## Best Practices
 
 Rules which enforce generally accepted best practices.
@@ -38,6 +18,25 @@ Rules which enforce generally accepted best practices.
 |[UnusedLocalVariable](UnusedLocalVariable)|Variable ''{0}'' defined but not used|3 (was 5)|
 
 
+## Design
+
+Rules that help you discover design issues.
+
+| Rule Name | Message | Priority |
+|-|-|-|
+|[AvoidDeeplyNestedIfStmts](AvoidDeeplyNestedIfStmts)|Deeply nested if..then statements are hard to read|3|
+|[CyclomaticComplexity](CyclomaticComplexity)|The {0} ''{1}'' has a{2} cyclomatic complexity of {3}.|5 (was 3)|
+|[CognitiveComplexity](CognitiveComplexity)|The {0} ''{1}'' has a{2} cognitive complexity of {3}, current threshold is {4}|5 (was 3)|
+|[ExcessiveClassLength](ExcessiveClassLength)|Avoid really long classes.|4 (was 3)|
+|[ExcessiveParameterList](ExcessiveParameterList)|Avoid long parameter lists.|5 (was 3)|
+|[ExcessivePublicCount](ExcessivePublicCount)|This class has a bunch of public methods and attributes|5 (was 3)|
+|[NcssConstructorCount](NcssConstructorCount)|The constructor has an NCSS line count of {0}|3|
+|[NcssMethodCount](NcssMethodCount)|The method ''{0}()'' has an NCSS line count of {1}|3|
+|[NcssTypeCount](NcssTypeCount)|The type has an NCSS line count of {0}|3|
+|[StdCyclomaticComplexity](StdCyclomaticComplexity)|The {0} ''{1}'' has a Standard Cyclomatic Complexity of {2}.|5 (was 3)|
+|[TooManyFields](TooManyFields)|Too many fields|3|
+
+
 ## Documentation
 
 Rules that are related to code documentation.
@@ -45,6 +44,41 @@ Rules that are related to code documentation.
 | Rule Name | Message | Priority |
 |-|-|-|
 |[ApexDoc](ApexDoc)|ApexDoc comment is missing or incorrect|5 (was 3)|
+
+
+## Code Style
+
+Rules which enforce a specific coding style.
+
+| Rule Name | Message | Priority |
+|-|-|-|
+|[ClassNamingConventions](ClassNamingConventions)|The {0} name ''{1}'' doesn''t match ''{2}''|1|
+|[IfElseStmtsMustUseBraces](IfElseStmtsMustUseBraces)|Avoid using 'if...else' statements without curly braces|1 (was 3)|
+|[IfStmtsMustUseBraces](IfStmtsMustUseBraces)|Avoid using if statements without curly braces|1 (was 3)|
+|[FieldDeclarationsShouldBeAtStart](FieldDeclarationsShouldBeAtStart)|Field declaration for ''{0}'' should be before method declarations in its class|3|
+|[FieldNamingConventions](FieldNamingConventions)|The {0} name ''{1}'' doesn''t match ''{2}''|1|
+|[ForLoopsMustUseBraces](ForLoopsMustUseBraces)|Avoid using 'for' statements without curly braces|1 (was 3)|
+|[FormalParameterNamingConventions](FormalParameterNamingConventions)|The {0} name ''{1}'' doesn''t match ''{2}''|1|
+|[LocalVariableNamingConventions](LocalVariableNamingConventions)|The {0} name ''{1}'' doesn''t match ''{2}''|1|
+|[MethodNamingConventions](MethodNamingConventions)|The {0} name ''{1}'' doesn''t match ''{2}''|1|
+|[OneDeclarationPerLine](OneDeclarationPerLine)|Use one statement for each line, it enhances code readability.|3 (was 1)|
+|[PropertyNamingConventions](PropertyNamingConventions)|The {0} name ''{1}'' doesn''t match ''{2}''|1|
+|[VariableNamingConventions](VariableNamingConventions)|This rule is deprecated|-|
+|[WhileLoopsMustUseBraces](WhileLoopsMustUseBraces)|Avoid using 'while' statements without curly braces|1 (was 3)|
+
+
+## Performance
+
+Rules that flag suboptimal code.
+
+| Rule Name | Message | Priority |
+|-|-|-|
+|[AvoidDebugStatements](AvoidDebugStatements)|Avoid debug statements since they impact on performance|1 (was 3)|
+|[AvoidDmlStatementsInLoops](AvoidDmlStatementsInLoops)|This rule is deprecated|-|
+|[AvoidSoqlInLoops](AvoidSoqlInLoops)|This rule is deprecated|-|
+|[AvoidSoslInLoops](AvoidSoslInLoops)|This rule is deprecated|-|
+|[EagerlyLoadedDescribeSObjectResult](EagerlyLoadedDescribeSObjectResult)|DescribeSObjectResult could be being loaded eagerly with all child relationships.|4 (was 3)|
+|[OperationWithLimitsInLoop](OperationWithLimitsInLoop)|Avoid operations in loops that may hit governor limits|2 (was 3)|
 
 
 ## Error Prone
@@ -66,40 +100,6 @@ Rules to detect constructs that are either broken, extremely confusing or prone 
 |[MethodWithSameNameAsEnclosingClass](MethodWithSameNameAsEnclosingClass)|Classes should not have non-constructor methods with the same name as the class|3|
 |[OverrideBothEqualsAndHashcode](OverrideBothEqualsAndHashcode)|Ensure you override both equals() and hashCode()|3|
 |[TestMethodsMustBeInTestClasses](TestMethodsMustBeInTestClasses)|Test methods must be in test classes|3|
-
-
-## Code Style
-
-Rules which enforce a specific coding style.
-
-| Rule Name | Message | Priority |
-|-|-|-|
-|[ClassNamingConventions](ClassNamingConventions)|The {0} name ''{1}'' doesn''t match ''{2}''|1|
-|[IfElseStmtsMustUseBraces](IfElseStmtsMustUseBraces)|Avoid using 'if...else' statements without curly braces|1 (was 3)|
-|[IfStmtsMustUseBraces](IfStmtsMustUseBraces)|Avoid using if statements without curly braces|1 (was 3)|
-|[FieldDeclarationsShouldBeAtStart](FieldDeclarationsShouldBeAtStart)|Field declaration for ''{0}'' should be before method declarations in its class|3|
-|[FieldNamingConventions](FieldNamingConventions)|The {0} name ''{1}'' doesn''t match ''{2}''|1|
-|[ForLoopsMustUseBraces](ForLoopsMustUseBraces)|Avoid using 'for' statements without curly braces|1 (was 3)|
-|[FormalParameterNamingConventions](FormalParameterNamingConventions)|The {0} name ''{1}'' doesn''t match ''{2}''|1|
-|[LocalVariableNamingConventions](LocalVariableNamingConventions)|The {0} name ''{1}'' doesn''t match ''{2}''|1|
-|[MethodNamingConventions](MethodNamingConventions)|The {0} name ''{1}'' doesn''t match ''{2}''|1|
-|[OneDeclarationPerLine](OneDeclarationPerLine)|Use one statement for each line, it enhances code readability.|3 (was 1)|
-|[PropertyNamingConventions](PropertyNamingConventions)|The {0} name ''{1}'' doesn''t match ''{2}''|1|
-|[WhileLoopsMustUseBraces](WhileLoopsMustUseBraces)|Avoid using 'while' statements without curly braces|1 (was 3)|
-
-
-## Performance
-
-Rules that flag suboptimal code.
-
-| Rule Name | Message | Priority |
-|-|-|-|
-|[AvoidDebugStatements](AvoidDebugStatements)|Avoid debug statements since they impact on performance|1 (was 3)|
-|[AvoidDmlStatementsInLoops](AvoidDmlStatementsInLoops)|This rule is deprecated|-|
-|[AvoidSoqlInLoops](AvoidSoqlInLoops)|This rule is deprecated|-|
-|[AvoidSoslInLoops](AvoidSoslInLoops)|This rule is deprecated|-|
-|[EagerlyLoadedDescribeSObjectResult](EagerlyLoadedDescribeSObjectResult)|DescribeSObjectResult could be being loaded eagerly with all child relationships.|4 (was 3)|
-|[OperationWithLimitsInLoop](OperationWithLimitsInLoop)|Avoid operations in loops that may hit governor limits|2 (was 3)|
 
 
 ## Security
