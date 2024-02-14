@@ -2,7 +2,7 @@
 
 ### Message
 
-The method ''{0}()'' has an NCSS line count of {1}
+The method ''{0}()'' has an NCSS line count of {1} (limit: {2})
 
 ### Description
 
