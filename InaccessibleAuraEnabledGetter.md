@@ -12,7 +12,7 @@ and Lightning Web Components.
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

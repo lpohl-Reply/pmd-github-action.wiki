@@ -13,7 +13,7 @@ annotation for test classes and methods.
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

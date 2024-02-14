@@ -10,7 +10,7 @@ Non-constructor methods should not have the same name as the enclosing class.
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

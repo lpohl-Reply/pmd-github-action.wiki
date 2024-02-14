@@ -10,7 +10,7 @@ Empty block statements serve no purpose and should be removed.
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

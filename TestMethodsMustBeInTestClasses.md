@@ -16,7 +16,7 @@ Test methods marked as a testMethod or annotated with @IsTest,
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

@@ -10,7 +10,7 @@ Avoid creating deeply nested if-then statements since they are harder to read an
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

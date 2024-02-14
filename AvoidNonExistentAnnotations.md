@@ -13,7 +13,7 @@ Apex supported non existent annotations for legacy reasons.
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

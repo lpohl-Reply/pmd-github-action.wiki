@@ -10,7 +10,7 @@ Avoid directly accessing Trigger.old and Trigger.new as it can lead to a bug. Tr
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

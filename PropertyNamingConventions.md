@@ -15,7 +15,7 @@ Configurable naming conventions for property declarations. This rule reports
 
 ### Priority
 
-1 (was 1)
+1
 
 ### Example
 

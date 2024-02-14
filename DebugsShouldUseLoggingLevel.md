@@ -12,7 +12,7 @@ Having the Logging Level specified provides a cleaner log, and improves readabil
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

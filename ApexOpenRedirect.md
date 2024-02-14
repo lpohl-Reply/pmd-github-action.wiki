@@ -11,7 +11,7 @@ redirecting users to phishing sites.
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

@@ -13,7 +13,7 @@ See more here: <https://developer.salesforce.com/page/Trigger_Frameworks_and_Ape
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

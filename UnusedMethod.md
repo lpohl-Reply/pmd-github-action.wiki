@@ -46,7 +46,7 @@ well-formed `sfdx-project.json`:
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

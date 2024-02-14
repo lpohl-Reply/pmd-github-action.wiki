@@ -15,7 +15,7 @@ Configurable naming conventions for type declarations. This rule reports
 
 ### Priority
 
-1 (was 1)
+1
 
 ### Example
 

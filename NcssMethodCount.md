@@ -12,7 +12,7 @@ lines of code that are split are counted as one.
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

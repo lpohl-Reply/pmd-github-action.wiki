@@ -42,11 +42,10 @@ class Rule:
 
     def get_priority_str(self):
         priority = self.priority
-        if self.is_overridden or self.override_priority == self.priority:
+        if self.is_overridden and self.override_priority != self.priority:
             priority = f"{self.override_priority} (was {self.priority})"
 
         return priority
-
 
     def store_md(self) -> None:
         if self.deprecated:

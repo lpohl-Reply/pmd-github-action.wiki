@@ -65,7 +65,7 @@ should be [suppressed](pmd_userdocs_suppressing_warnings.html).
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

@@ -10,7 +10,7 @@ Field declarations should appear before method declarations within a class.
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

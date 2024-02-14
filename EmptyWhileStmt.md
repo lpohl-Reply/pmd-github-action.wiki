@@ -12,7 +12,7 @@ a while loop that does a lot in the exit expression, rewrite it to make it clear
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

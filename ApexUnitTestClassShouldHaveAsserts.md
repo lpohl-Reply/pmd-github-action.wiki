@@ -12,7 +12,7 @@ patterns can be specified using the 'additionalAssertMethodPattern' property if 
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

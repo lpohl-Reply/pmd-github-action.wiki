@@ -10,7 +10,7 @@ Empty If Statement finds instances where a condition is checked but nothing is d
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

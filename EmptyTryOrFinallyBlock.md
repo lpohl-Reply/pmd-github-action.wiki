@@ -10,7 +10,7 @@ Avoid empty try or finally blocks - what's the point?
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

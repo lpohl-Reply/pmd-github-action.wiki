@@ -14,7 +14,7 @@ Configurable naming conventions for field declarations. This rule reports variab
 
 ### Priority
 
-1 (was 1)
+1
 
 ### Example
 

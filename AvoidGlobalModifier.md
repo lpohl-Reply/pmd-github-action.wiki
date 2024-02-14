@@ -11,7 +11,7 @@ Many interfaces (e.g. Batch) required global modifiers in the past but don't req
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

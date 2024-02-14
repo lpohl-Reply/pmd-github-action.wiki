@@ -12,7 +12,7 @@ city/state/zip fields could park them within a single Address field.
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

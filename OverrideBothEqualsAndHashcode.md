@@ -14,7 +14,7 @@ This is especially important when [Using Custom Types in Map Keys and Sets](http
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

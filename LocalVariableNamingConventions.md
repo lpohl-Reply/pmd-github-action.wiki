@@ -15,7 +15,7 @@ Configurable naming conventions for local variable declarations.
 
 ### Priority
 
-1 (was 1)
+1
 
 ### Example
 

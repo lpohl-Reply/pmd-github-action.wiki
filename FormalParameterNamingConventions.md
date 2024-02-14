@@ -15,7 +15,7 @@ Configurable naming conventions for formal parameters of methods.
 
 ### Priority
 
-1 (was 1)
+1
 
 ### Example
 

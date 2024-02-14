@@ -11,7 +11,7 @@ user running it.
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 

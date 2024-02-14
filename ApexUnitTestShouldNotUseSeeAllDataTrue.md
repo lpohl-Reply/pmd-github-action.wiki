@@ -10,7 +10,7 @@ Apex unit tests should not use @isTest(seeAllData=true) because it opens up the 
 
 ### Priority
 
-3 (was 3)
+3
 
 ### Example
 
