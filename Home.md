@@ -1,4 +1,4 @@
-# Table of Contents
+# PMD Rules as applied at Arlanis reply
 
 
 ## Design
@@ -8,14 +8,13 @@ Rules that help you discover design issues.
 | Rule Name | Message | Priority |
 |-|-|-|
 |[AvoidDeeplyNestedIfStmts](AvoidDeeplyNestedIfStmts)|Deeply nested if..then statements are hard to read|3 (was 3)|
-|[UnusedMethod](UnusedMethod)|Unused methods make understanding code harder|3 (was 3)|
 |[CyclomaticComplexity](CyclomaticComplexity)|The {0} ''{1}'' has a{2} cyclomatic complexity of {3}.|5 (was 3)|
 |[CognitiveComplexity](CognitiveComplexity)|The {0} ''{1}'' has a{2} cognitive complexity of {3}, current threshold is {4}|5 (was 3)|
 |[ExcessiveClassLength](ExcessiveClassLength)|Avoid really long classes.|4 (was 3)|
 |[ExcessiveParameterList](ExcessiveParameterList)|Avoid long parameter lists.|5 (was 3)|
-|[ExcessivePublicCount](ExcessivePublicCount)|The class {0} has {1} public methods, attributes, and properties (limit: {2})|5 (was 3)|
+|[ExcessivePublicCount](ExcessivePublicCount)|This class has a bunch of public methods and attributes|5 (was 3)|
 |[NcssConstructorCount](NcssConstructorCount)|The constructor has an NCSS line count of {0}|3 (was 3)|
-|[NcssMethodCount](NcssMethodCount)|The method ''{0}()'' has an NCSS line count of {1} (limit: {2})|3 (was 3)|
+|[NcssMethodCount](NcssMethodCount)|The method ''{0}()'' has an NCSS line count of {1}|3 (was 3)|
 |[NcssTypeCount](NcssTypeCount)|The type has an NCSS line count of {0}|3 (was 3)|
 |[StdCyclomaticComplexity](StdCyclomaticComplexity)|The {0} ''{1}'' has a Standard Cyclomatic Complexity of {2}.|5 (was 3)|
 |[TooManyFields](TooManyFields)|Too many fields|3 (was 3)|
@@ -35,7 +34,7 @@ Rules which enforce generally accepted best practices.
 |[AvoidGlobalModifier](AvoidGlobalModifier)|Avoid using global modifier|3 (was 3)|
 |[AvoidLogicInTrigger](AvoidLogicInTrigger)|Avoid logic in triggers|3 (was 3)|
 |[DebugsShouldUseLoggingLevel](DebugsShouldUseLoggingLevel)|Calls to System.debug should specify a logging level.|3 (was 3)|
-|[UnusedLocalVariable](UnusedLocalVariable)|Variable ''{0}'' defined but not used|3 (was 3)|
+|[UnusedLocalVariable](UnusedLocalVariable)|Variable ''{0}'' defined but not used|3 (was 5)|
 
 
 ## Documentation
@@ -85,6 +84,7 @@ Rules which enforce a specific coding style.
 |[MethodNamingConventions](MethodNamingConventions)|The {0} name ''{1}'' doesn''t match ''{2}''|1 (was 1)|
 |[OneDeclarationPerLine](OneDeclarationPerLine)|Use one statement for each line, it enhances code readability.|3 (was 1)|
 |[PropertyNamingConventions](PropertyNamingConventions)|The {0} name ''{1}'' doesn''t match ''{2}''|1 (was 1)|
+|[VariableNamingConventions](VariableNamingConventions)|This rule is deprecated|-|
 |[WhileLoopsMustUseBraces](WhileLoopsMustUseBraces)|Avoid using 'while' statements without curly braces|1 (was 3)|
 
 

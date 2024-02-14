@@ -10,7 +10,7 @@ Detects when a local variable is declared and/or assigned but not used.
 
 ### Priority
 
-3 (was 3)
+3 (was 5)
 
 ### Example
 

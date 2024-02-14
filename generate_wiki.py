@@ -14,9 +14,26 @@ class Rule:
 
         if not self.deprecated:
             self.message = rule.get('message')
-            self.description = rule.find('pmd:description', namespace).text.strip()
-            self.priority = rule.find('pmd:priority', namespace).text.strip()
-            self.example = rule.find('pmd:example', namespace).text.strip()
+            if self.message == None:
+                self.message = 'No message provided'
+
+            self.description = rule.find('pmd:description', namespace)
+            if self.description != None:
+                self.description = self.description.text.strip()
+            else:
+                self.description = 'No description provided'
+            
+            self.priority = rule.find('pmd:priority', namespace)
+            if self.priority != None:
+                self.priority = self.priority.text.strip()
+            else:
+                self.priority = 5
+
+            self.example = rule.find('pmd:example', namespace)
+            if self.example != None:
+                self.example = self.example.text.strip()
+            else:
+                self.example = '// No example provided'
 
             self.is_overridden = False
             self.override_priority = self.priority
